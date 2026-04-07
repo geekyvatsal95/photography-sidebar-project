@@ -14,8 +14,7 @@ A modern photography sidebar UI built using HTML and CSS.
 - CSS
 
 ## 🌐 Live Demo
-https://your-username.github.io/photography-sidebar-project/
-
+https://geekyvatsal95.github.io/photography-sidebar-project/
 ## 📸 Preview
 
 <img width="1918" height="868" alt="image" src="https://github.com/user-attachments/assets/bab7c4ca-3291-481a-bdc4-da7507c54212" />
