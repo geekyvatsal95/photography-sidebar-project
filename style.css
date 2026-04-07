@@ -4,6 +4,7 @@
     font-family: "Poppins", sans-serif;
 }
 
+/* main background */
 .main_box{
     background: url("./photo.jpg");
     height: 100vh;
@@ -11,6 +12,7 @@
     background-position: center;
 }
 
+/* hamburger */
 .btn_one i{
     color: white;
     font-size: 30px;
@@ -19,26 +21,35 @@
     left: 16px;
     line-height: 60px;
     cursor: pointer;
+    transition: 0.3s;
 }
 
+.btn_one i:hover{
+    font-size: 40px;
+}
+
+/* sidebar */
 .sidebar_menu{
     position: fixed;
     left: -300px;
     height: 100vh;
     width: 300px;
-    background-color: rgba(255, 255, 255, 0.1);
-    box-shadow: 0 0 6px rgba(255, 255, 255, 0.5);
-    transition: all 0.3s linear;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.3);
+    transition: all 0.4s ease-in-out;
 }
 
-.sidebar_menu .logo {
+/* logo */
+.sidebar_menu .logo{
     position: absolute;
     width: 100%;
     line-height: 60px;
     box-shadow: 0 2px 4px rgba(255, 255, 255, 0.5);
 }
 
-.sidebar_menu .logo a {
+.sidebar_menu .logo a{
     position: absolute;
     left: 50px;
     color: white;
@@ -47,70 +58,132 @@
     font-weight: 500;
 }
 
+/* close button */
+.sidebar_menu .btn_two i{
+    position: absolute;
+    left: 270px;
+    color: grey;
+    font-size: 25px;
+    line-height: 60px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn_two i:hover{
+    font-size: 30px;
+}
+
+/* menu */
 .sidebar_menu .menu{
     position: absolute;
     width: 100%;
     top: 80px;
 }
 
-.sidebar_menu .btn_two i{
-    position: absolute;
-    left: 275px;
-    opacity: 1;
-    color: grey;
-    font-size: 25px;
-    line-height: 60px;
-    cursor: pointer;
-}
-
 .sidebar_menu .menu li{
     margin-top: 6px;
     padding: 14px 20px;
+    transition: 0.3s;
 }
 
-.sidebar_menu .menu i,a{
+.sidebar_menu .menu li:hover{
+    background: rgba(255,255,255,0.2);
+    border-left: 4px solid white;
+}
+
+/* icons + links */
+.sidebar_menu .menu i,
+.sidebar_menu .menu a{
     color: white;
     text-decoration: none;
     font-size: 20px;
-
 }
+
 .sidebar_menu .menu i{
     padding-right: 8px;
 }
+
+/* social */
 .sidebar_menu .social_media{
-    color: white;
-    opacity: 0.5;
     position: absolute;
     left: 25%;
     bottom: 50px;
 }
+
 .sidebar_menu .social_media i{
     color: white;
     opacity: 0.5;
     padding: 0 5px;
+    transition: 0.3s;
 }
-#check{
-    display: none;
-}
-.sidebar_menu .menu li:hover{
-    box-shadow: 0 0 4px rgba(255, 255, 255, 0.5);
-}
-.btn_one i:hover{
-    font-size: 40px;
-}
-.btn_two i:hover{
-    font-size: 30px;
-}
+
 .sidebar_menu .social_media i:hover{
     opacity: 1;
     transform: scale(1.2);
 }
+
+/* hidden checkbox */
+#check{
+    display: none;
+}
+
+/* open sidebar */
 #check:checked ~ .sidebar_menu{
     left: 0;
 }
+
+/* hide hamburger */
 #check:checked ~ .btn_one i{
     opacity: 0;
 }
 
+/* overlay */
+.overlay{
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100vh;
+    width: 100%;
+    background: rgba(0,0,0,0.5);
+    opacity: 0;
+    pointer-events: none;
+    transition: 0.3s;
+}
 
+#check:checked ~ .overlay{
+    opacity: 1;
+    pointer-events: auto;
+}
 
+/* hero section */
+.hero_text{
+    position: absolute;
+    top: 40%;
+    left: 30%;
+    color: white;
+}
+
+.hero_text h1{
+    font-size: 50px;
+}
+
+.hero_text p{
+    font-size: 20px;
+    opacity: 0.8;
+}
+
+/* button */
+.btn{
+    margin-top: 10px;
+    padding: 10px 20px;
+    background: white;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover{
+    background: transparent;
+    color: white;
+    border: 1px solid white;
+}
